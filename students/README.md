@@ -4,6 +4,7 @@
 
 | Логин | Имя | ОС |
 |-------|-----|----|
+| [akidaitsme](akidaitsme/ABOUT.md) | Ak1daItsMe | Windows 11 Pro |
 
 ## Как попасть в список
 
