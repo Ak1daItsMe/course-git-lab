@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ak1daItsMe — инженер TaskFlow</title>
+  <meta name="description" content="Учебная страница инженера курса TaskFlow: профиль, цель на курсе и шпаргалка по Git Flow.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">TaskFlow · Sprint 0 · онбординг по Git Flow</p>
+      <h1>Привет, я Ak1daItsMe</h1>
+      <p class="lead">
+        Junior-инженер курса TaskFlow. Учусь вести задачу по Git Flow —
+        от feature-ветки до Pull Request&#8217;а в <code>develop</code>.
+      </p>
+      <ul class="badges">
+        <li>логин <strong>akidaitsme</strong></li>
+        <li>Windows 11 Pro</li>
+        <li>Git 2.51.2</li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <section class="card" aria-labelledby="profile-title">
+      <h2 id="profile-title">Профиль</h2>
+      <dl class="facts">
+        <div>
+          <dt>Логин</dt>
+          <dd><code>akidaitsme</code></dd>
+        </div>
+        <div>
+          <dt>GitHub</dt>
+          <dd><a href="https://github.com/Ak1daItsMe">@Ak1daItsMe</a></dd>
+        </div>
+        <div>
+          <dt>Операционная система</dt>
+          <dd>Windows 11 Pro</dd>
+        </div>
+        <div>
+          <dt>Git</dt>
+          <dd>2.51.2</dd>
+        </div>
+        <div>
+          <dt>Роль на курсе</dt>
+          <dd>Junior / стажёр</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="card" aria-labelledby="goal-title">
+      <h2 id="goal-title">Цель на курсе</h2>
+      <p>
+        Научиться разрабатывать backend на Python — REST API на FastAPI с PostgreSQL,
+        миграциями Alembic и запуском в Docker — и работать в команде по Git Flow:
+        вести задачу от feature-ветки до Pull Request&#8217;а в <code>develop</code>,
+        читать чужие изменения и проходить ревью.
+      </p>
+      <h3>Что уже освоено после занятия 1</h3>
+      <ul class="ticks">
+        <li>ветка от обновлённой <code>develop</code> и осмысленные снимки;</li>
+        <li>Pull Request в <code>develop</code> с описанием «что и зачем»;</li>
+        <li>синхронизация feature-ветки и разрешение конфликтов слияния;</li>
+        <li>учебный hotfix от <code>main</code> с вливанием в <code>main</code> и <code>develop</code>;</li>
+        <li>секреты вне Git: локально <code>.env</code>, в репозитории <code>.env.example</code>.</li>
+      </ul>
+    </section>
+
+    <section class="card card--wide" aria-labelledby="flow-title">
+      <h2 id="flow-title">Git Flow в пяти ветках</h2>
+      <ol class="branches">
+        <li class="branch">
+          <h3><code>main</code></h3>
+          <p>Стабильная линия: то, что выпущено. Каждый релиз — тег.</p>
+          <p class="route">← из <code>release/*</code> и <code>hotfix/*</code></p>
+        </li>
+        <li class="branch">
+          <h3><code>develop</code></h3>
+          <p>Черновик следующего релиза: сюда через Pull Request вливаются фичи.</p>
+          <p class="route">← из <code>feature/*</code>, <code>release/*</code>, <code>hotfix/*</code></p>
+        </li>
+        <li class="branch">
+          <h3><code>feature/*</code></h3>
+          <p>Одна задача — одна ветка. Живёт изолированно и не мешает другим.</p>
+          <p class="route">от <code>develop</code> → в <code>develop</code></p>
+        </li>
+        <li class="branch">
+          <h3><code>release/*</code></h3>
+          <p>Заморозка перед выходом: только багфиксы и номер версии.</p>
+          <p class="route">от <code>develop</code> → в <code>main</code> и обратно в <code>develop</code></p>
+        </li>
+        <li class="branch">
+          <h3><code>hotfix/*</code></h3>
+          <p>Срочный фикс выпущенной версии, не дожидаясь следующего релиза.</p>
+          <p class="route">от <code>main</code> → в <code>main</code> и в <code>develop</code></p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="card card--wide" aria-labelledby="materials-title">
+      <h2 id="materials-title">Материалы</h2>
+      <ul class="links">
+        <li>
+          <a href="https://github.com/Ak1daItsMe/course-git-lab/pull/4">Pull Request #4</a>
+          — онбординг по Git Flow, цель — <code>develop</code>
+        </li>
+        <li>
+          <a href="https://github.com/Ak1daItsMe/course-git-lab/blob/feature/akidaitsme-intro/students/akidaitsme/ABOUT.md"><code>students/akidaitsme/ABOUT.md</code></a>
+          — профиль инженера
+        </li>
+        <li>
+          <a href="https://github.com/Ak1daItsMe/course-git-lab/blob/feature/akidaitsme-intro/students/akidaitsme/NOTES.md"><code>students/akidaitsme/NOTES.md</code></a>
+          — заметки про Git и Git Flow, таблица «ветка → откуда → куда → зачем»
+        </li>
+        <li>
+          <a href="https://github.com/Ak1daItsMe/course-git-lab/blob/feature/akidaitsme-hw1/GIT_REPORT.md"><code>GIT_REPORT.md</code></a>
+          — письменный отчёт с разбором конфликта и hotfix&#8217;а
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        Домашняя работа №1 · ветка <code>feature/akidaitsme-hw1</code> ·
+        <a href="https://github.com/Ak1daItsMe/course-git-lab">course-git-lab</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
